@@ -1,0 +1,79 @@
+{
+ "/": [
+  "Breads_1.fill-200x200-c100.jpg",
+  "Anadama_bread_1.fill-180x140-c100.jpg",
+  "Bean-jam-bunanpankatori-cityj.fill-180x140-c100.jpg",
+  "Appam_served_with_Coconut_Mil.fill-180x140-c100.jpg",
+  "Arepa_asada.fill-180x140-c100.jpg",
+  "hof-cornell-university-filter.fill-430x210-c100.jpg",
+  "reykjavik-sverrir-thorolfsson.fill-430x210-c100.jpg",
+  "vik.fill-430x210-c100.jpg",
+  "yeast.fill-430x254-c100.jpg",
+  "Bedouins_making_bread.fill-430x254-c100.jpg",
+  "Olandshvedebrod_6082070226.fill-430x254-c100.jpg",
+  "bakingsoda.fill-430x254-c100.jpg",
+  "sliced.fill-430x254-c100.jpg",
+  "bostoncream.fill-430x254-c100.jpg",
+  "breads1.fill-1920x600.jpg"
+ ],
+ "/breads/": [
+  "Bagel.fill-180x180-c100.jpg",
+  "Bagel.fill-180x180-c100.jpg",
+  "Bolani_Afghan_bread_01.fill-180x180-c100.jpg",
+  "Sourdough_rye_with_walnuts.fill-180x180-c100.jpg",
+  "Bhakri_1.fill-180x180-c100.jpg",
+  "Bazin.fill-180x180-c100.jpg",
+  "Bammies.fill-180x180-c100.jpg",
+  "Baguette_de_pain_WikiCheese_L.fill-180x180-c100.jpg",
+  "Bagel.fill-180x180-c100.jpg",
+  "Arepa_asada.fill-180x180-c100.jpg",
+  "Appam_served_with_Coconut_Mil.fill-180x180-c100.jpg",
+  "Bean-jam-bunanpankatori-cityj.fill-180x180-c100.jpg"
+ ],
+ "/locations/": [
+  "Akranes.fill-660x270-c75.jpg",
+  "hof-cornell-university-filter.fill-660x270-c75.jpg",
+  "Hofn.fill-660x270-c75.jpg",
+  "reykjavik-sverrir-thorolfsson.fill-660x270-c75.jpg",
+  "aevar-gudmundsson-selfoss.fill-660x270-c75.jpg",
+  "vik.fill-660x270-c75.jpg"
+ ],
+ "/blog/": [
+  "Olandshvedebrod_6082070226.fill-850x450-c50.jpg",
+  "bostoncream.fill-850x450-c50.jpg",
+  "Bedouins_making_bread.fill-850x450-c50.jpg",
+  "bakingsoda.fill-850x450-c50.jpg",
+  "sliced.fill-850x450-c50.jpg",
+  "yeast.fill-850x450-c50.jpg"
+ ],
+ "/gallery/": [
+  "breads1.fill-285x200-c100.jpg",
+  "breads2.fill-285x200-c100.jpg",
+  "breads3.fill-285x200-c100.jpg",
+  "breads4.fill-285x200-c100.jpg",
+  "bread5.fill-285x200-c100.jpg",
+  "bread6.fill-285x200-c100.jpg",
+  "yeast.fill-285x200-c100.jpg",
+  "Bedouins_making_bread.fill-285x200-c100.jpg",
+  "Olandshvedebrod_6082070226.fill-285x200-c100.jpg",
+  "soda_bread.fill-285x200-c100.jpg",
+  "sliced.fill-285x200-c100.jpg",
+  "Olandshvedebrod_6082070226.fill-1920x600.jpg"
+ ],
+ "/contact-us/": [],
+ "/about/": [
+  "sprint_crew.width-500.jpg"
+ ],
+ "/breads/bagel/": [
+  "Bagel.width-500.jpg",
+  "Bagel.width-500.jpg"
+ ],
+ "/blog/wild-yeast/": [
+  "roberta_johnson.fill-50x50-c100.jpg",
+  "Sourdough_rye_with_walnuts.fill-600x600.jpg",
+  "yeast.fill-1920x600.jpg"
+ ],
+ "/locations/reykjavik/": [
+  "reykjavik-sverrir-thorolfsson.fill-1920x600.jpg"
+ ]
+}

@@ -11,3 +11,6 @@
 *.otf binary
 *.svg text eol=lf
 *.bundle binary
+
+# 원본 기대값은 커밋 때 줄바꿈을 바꾸지 않는다
+tests/expected/** -text

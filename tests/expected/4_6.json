@@ -1,0 +1,32 @@
+{
+ "links": [
+  [
+   "Locations",
+   "/locations/"
+  ],
+  [
+   "",
+   "/locations/new-york/"
+  ],
+  [
+   "Hof",
+   "/locations/new-york/"
+  ],
+  [
+   "",
+   "/locations/reykjavik/"
+  ],
+  [
+   "Reykjavik",
+   "/locations/reykjavik/"
+  ],
+  [
+   "",
+   "/locations/london/"
+  ],
+  [
+   "Vik",
+   "/locations/london/"
+  ]
+ ]
+}

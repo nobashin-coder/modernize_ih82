@@ -1,0 +1,62 @@
+{
+ "wild-yeast": [
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ],
+  [
+   "fermentation",
+   "/blog/tags/fermentation"
+  ]
+ ],
+ "bread-circuses": [
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ],
+  [
+   "fire",
+   "/blog/tags/fire"
+  ]
+ ],
+ "icelandic-baking": [
+  [
+   "grain",
+   "/blog/tags/grain"
+  ],
+  [
+   "fermentation",
+   "/blog/tags/fermentation"
+  ]
+ ],
+ "joy-baking-soda": [
+  [
+   "grain",
+   "/blog/tags/grain"
+  ],
+  [
+   "soda",
+   "/blog/tags/soda"
+  ],
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ]
+ ],
+ "sliced-bread": [
+  [
+   "sandwich",
+   "/blog/tags/sandwich"
+  ],
+  [
+   "baking",
+   "/blog/tags/baking"
+  ]
+ ],
+ "desserts-benefits": [
+  [
+   "dessert",
+   "/blog/tags/dessert"
+  ]
+ ]
+}

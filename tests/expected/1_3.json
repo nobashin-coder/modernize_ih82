@@ -1,0 +1,33 @@
+{
+ "has_submenu": true,
+ "menu": [
+  [
+   "Breads",
+   "/breads/"
+  ],
+  [
+   "Bagel",
+   "/breads/bagel/"
+  ],
+  [
+   "Locations",
+   "/locations/"
+  ],
+  [
+   "Blog",
+   "/blog/"
+  ],
+  [
+   "Gallery",
+   "/gallery/"
+  ],
+  [
+   "Contact Us",
+   "/contact-us/"
+  ],
+  [
+   "About",
+   "/about/"
+  ]
+ ]
+}

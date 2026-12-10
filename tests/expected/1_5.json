@@ -1,0 +1,96 @@
+{
+ "/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/breads/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/locations/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/blog/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/gallery/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/contact-us/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/about/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/blog/tags/yeast/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/search/?q=bread": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/breads/bagel/": [
+  [
+   "/search",
+   "get"
+  ],
+  [
+   "q"
+  ]
+ ],
+ "/search?q=bread": [
+  301,
+  "/search/?q=bread"
+ ]
+}

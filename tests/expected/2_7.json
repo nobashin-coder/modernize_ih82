@@ -1,0 +1,72 @@
+{
+ "status": 200,
+ "lines": [
+  "The Wagtail Bakery",
+  "Toggle navigation",
+  "Breads",
+  "Locations",
+  "Blog",
+  "Gallery",
+  "Contact Us",
+  "About",
+  "Home",
+  "Blog",
+  "Blog",
+  "Welcome to our blog",
+  "Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry.",
+  "Copyright",
+  "The Wagtail Bakery",
+  ", 2019. All rights reserved.",
+  "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+ ],
+ "links": [
+  [
+   "The Wagtail Bakery",
+   "/"
+  ],
+  [
+   "",
+   "#"
+  ],
+  [
+   "Breads",
+   "/breads/"
+  ],
+  [
+   "Locations",
+   "/locations/"
+  ],
+  [
+   "Blog",
+   "/blog/"
+  ],
+  [
+   "Gallery",
+   "/gallery/"
+  ],
+  [
+   "Contact Us",
+   "/contact-us/"
+  ],
+  [
+   "About",
+   "/about/"
+  ],
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "",
+   "https://github.com/wagtail/wagtail"
+  ],
+  [
+   "",
+   "https://twitter.com/wagtailcms"
+  ],
+  [
+   "",
+   "https://wagtail.org/"
+  ]
+ ]
+}

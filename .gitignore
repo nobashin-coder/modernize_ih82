@@ -26,3 +26,11 @@ node_modules/
 .claude/settings.local.json
 .ruff_cache/
 .pytest_cache/
+
+# 검증 작업이 만드는 것(DB 사본 · 시험 산출물)
+bakerydemodb*
+*.bak
+*.sqlite3
+.coverage
+htmlcov/
+*.egg-info/

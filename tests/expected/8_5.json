@@ -1,0 +1,12 @@
+{
+ "image": {
+  "type": "wagtailimages.Image",
+  "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+  "download_url": "/media/original_images/breads1.jpg"
+ },
+ "document": {
+  "type": "wagtaildocs.Document",
+  "detail_url": "http://127.0.0.1:8000/api/v2/documents/1/",
+  "download_url": "http://127.0.0.1:8000/documents/1/menu-sample.txt"
+ }
+}

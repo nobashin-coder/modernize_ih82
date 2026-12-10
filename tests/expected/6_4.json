@@ -1,0 +1,10 @@
+[
+ {
+  "subject": "Contact message from Wagtail Demo site",
+  "to": [
+   "us@example.com"
+  ],
+  "body": "Subject: Hello\nYour Name: Kim\nYour Email: kim@example.com\nPurpose: Feedback\nBody: Nice bread",
+  "from": "you@example.com"
+ }
+]

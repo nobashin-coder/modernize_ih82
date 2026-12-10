@@ -54,15 +54,14 @@ INSTALLED_APPS = [
     'wagtail.admin',
     'wagtail.api.v2',
     'wagtail.locales',
-    'wagtail.contrib.modeladmin',
+    'wagtail_modeladmin',
     'wagtail.contrib.routable_page',
     'wagtail.contrib.simple_translation',
-    'wagtail.core',
+    'wagtail',
 
     'rest_framework',
     'modelcluster',
     'taggit',
-    'wagtailfontawesome',
     'debug_toolbar',
 
     'django.contrib.admin',
@@ -149,7 +148,6 @@ TIME_ZONE = 'UTC'
 
 USE_I18N = True
 
-USE_L10N = True
 
 USE_TZ = True
 
@@ -165,6 +163,14 @@ STATICFILES_FINDERS = [
 STATICFILES_DIRS = [
     os.path.join(PROJECT_DIR, 'static'),
 ]
+
+# wagtailfontawesome는 Wagtail 8과 앱으로는 맞지 않아(관리자 연결부가 옛 wagtail.core를 부른다)
+# INSTALLED_APPS에 넣지 않는다. 공개 화면의 아이콘에 쓰는 CSS와 글꼴 파일만 정적 경로로 제공한다.
+import importlib.util  # noqa: E402
+
+_fa = importlib.util.find_spec('wagtailfontawesome')
+if _fa and _fa.submodule_search_locations:
+    STATICFILES_DIRS.append(os.path.join(list(_fa.submodule_search_locations)[0], 'static'))
 
 STATIC_ROOT = os.path.join(PROJECT_DIR, 'collect_static')
 STATIC_URL = '/static/'

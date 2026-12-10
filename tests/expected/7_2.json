@@ -1,0 +1,98 @@
+{
+ "snap": {
+  "status": 200,
+  "lines": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Home",
+   "Gallery",
+   "Gallery",
+   "Some of our best-baked images, from around the world.",
+   "Breads 1",
+   "Breads 2",
+   "Breads 3",
+   "Breads 4",
+   "Breads 5",
+   "Breads 6",
+   "Yeast",
+   "Bedouins",
+   "Ølandshvedebrød",
+   "Soda Bread",
+   "Sandwich Bread",
+   "Copyright",
+   "The Wagtail Bakery",
+   ", 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "links": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ],
+   [
+    "",
+    "#"
+   ],
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "",
+    "https://github.com/wagtail/wagtail"
+   ],
+   [
+    "",
+    "https://twitter.com/wagtailcms"
+   ],
+   [
+    "",
+    "https://wagtail.org/"
+   ]
+  ]
+ },
+ "images": [
+  "breads1.fill-285x200-c100.jpg",
+  "breads2.fill-285x200-c100.jpg",
+  "breads3.fill-285x200-c100.jpg",
+  "breads4.fill-285x200-c100.jpg",
+  "bread5.fill-285x200-c100.jpg",
+  "bread6.fill-285x200-c100.jpg",
+  "yeast.fill-285x200-c100.jpg",
+  "Bedouins_making_bread.fill-285x200-c100.jpg",
+  "Olandshvedebrod_6082070226.fill-285x200-c100.jpg",
+  "soda_bread.fill-285x200-c100.jpg",
+  "sliced.fill-285x200-c100.jpg",
+  "Olandshvedebrod_6082070226.fill-1920x600.jpg"
+ ]
+}

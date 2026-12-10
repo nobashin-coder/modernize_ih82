@@ -1,0 +1,13 @@
+{
+ "before": {
+  "chocolate": 2,
+  "circus": 1,
+  "london": 1
+ },
+ "after": {
+  "chocolate": 2,
+  "circus": 1,
+  "london": 3,
+  "newword": 1
+ }
+}
