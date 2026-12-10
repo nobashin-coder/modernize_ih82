@@ -12,10 +12,10 @@
 
 ## 실행 환경
 
-명령은 저장소 루트에서 실행하고, 앱 Python은 `.\.venv\Scripts\python.exe`다(Windows PowerShell 표기).
+명령은 저장소 루트에서 실행하고, 앱 Python은 `.\.venv312\Scripts\python.exe`다(Windows PowerShell 표기). 원본 `.venv`(Python 3.10 · Wagtail 2.16.3)는 고치지 않는다.
 
-- 서버: `.\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8040`
-- 테스트: `.\.venv\Scripts\python.exe manage.py test`
+- 서버: `.\.venv312\Scripts\python.exe manage.py runserver 127.0.0.1:8040`
+- 테스트: `.\.venv312\Scripts\python.exe manage.py test`
 
 ## 공통 규칙
 
